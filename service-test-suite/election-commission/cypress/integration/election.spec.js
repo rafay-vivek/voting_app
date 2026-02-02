@@ -9,7 +9,7 @@ describe('Testing Election Commission Webpage', () => {
     cy.contains("Add Candidate")
     .should('be.visible')
     .click()
-    cy.contains('Add your candidates for election of K8s distribution here')
+    cy.contains('Add your candidates for the Messi vs Ronaldo vote')
     cy.contains("Candidate's Name")
     cy.contains("Candidate's Picture")
   })
@@ -25,8 +25,8 @@ describe('Testing Election Commission Webpage', () => {
     ).as('postresult')  
 
     cy.contains("Add Candidate").click()
-    cy.get("#candidateNameInput").type("RoostK8s")
-    cy.get("#candidateImageUrlInput").type("https://content.roost.io/content/images/2021/05/Roost-3D-Metallic---Horizontal---Light-Silver.png")
+    cy.get("#candidateNameInput").type("Messi")
+    cy.get("#candidateImageUrlInput").type("https://upload.wikimedia.org/wikipedia/commons/8/80/Lionel_Messi_20180626.jpg")
     cy.contains("Submit").should('be.visible').click()
 
     cy.wait('@postresult',{ responseTimeout: 5000 }).then((interception) => {
@@ -35,8 +35,8 @@ describe('Testing Election Commission Webpage', () => {
     })
 
     cy.contains("Add Candidate").click()
-    cy.get("#candidateNameInput").type("Helm")
-    cy.get("#candidateImageUrlInput").type("https://helm.sh/img/helm.svg")
+    cy.get("#candidateNameInput").type("Ronaldo")
+    cy.get("#candidateImageUrlInput").type("https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg")
     cy.contains("Submit").should('be.visible').click()
 
     cy.wait('@postresult',{ responseTimeout: 5000 }).then((interception) => {

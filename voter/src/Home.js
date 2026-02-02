@@ -189,7 +189,7 @@ class Home extends Component {
           <img src={kubernates} width="70px" height="70px" alt={"logo"}/>
         </div>
         <div className="heading">
-          How do you create a K8S cluster on your local system ?
+          Who is the football GOAT: Messi or Ronaldo?
         </div>
         <div className="cardContainer">
           {this.state.candidates.map((candidate, index) => {
