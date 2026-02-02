@@ -13,24 +13,12 @@ const (
 var (
 	candidates = []*Candidate{
 		{
-			Name:     "Roost",
-			ImageUrl: "https://roost.ai/hubfs/Roost-V3.svg",
+			Name:     "Messi",
+			ImageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/80/Lionel_Messi_20180626.jpg",
 		},
 		{
-			Name:     "Docker",
-			ImageUrl: "https://logos-world.net/wp-content/uploads/2021/02/Docker-Logo.png",
-		},
- 		{
- 			Name:     "MiniKube",
- 			ImageUrl: "https://miro.medium.com/max/400/0*KzqL3xqmXzV5PPjX.png",
- 		},
-// 		{
-// 		 	Name:     "K3D",
-// 			ImageUrl: "https://www.suse.com/c/wp-content/uploads/2021/02/K3D-Blog-Graphic-20210209.png",
-// 		},
-		{
-			Name: "Rancher",
-			ImageUrl: "https://rancher.com/assets/img/logos/rancher-logo-horiz-color.svg",
+			Name:     "Ronaldo",
+			ImageUrl: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg",
 		},
 	}
 )

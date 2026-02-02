@@ -154,7 +154,7 @@ class Result extends Component {
 					<img src={kubernates} width="70px" height="70px" alt={"logo"}/>
 				</div>
 				<div className="heading">
-					Developers preference for building K8S cluster, as of{' '}
+					Messi vs Ronaldo vote results, as of{' '}
 					{date.toLocaleString()}
 				</div>
 				<div className="cardContainer">
